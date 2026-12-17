@@ -12,7 +12,7 @@ repository, so none of these numbers could be re-run. `historical_log.py` reads 
 | Model | 3 convolution + pooling blocks, dense 256, sigmoid output; Adam, 30 epochs |
 | Training accuracy, epoch 30 | 99.2% |
 | Validation accuracy, epoch 30 (best: 82.8% at epoch 25) | 80.7% |
-| Validation loss | lowest 0.59 at epoch 6, then rising to 0.90 to 1.21 |
+| Validation loss | lowest 0.59 at epoch 6, then between 0.68 and 1.21 for the remaining epochs |
 | Test batches (cell 53) | precision 0.775, recall 0.738, accuracy 0.734, with "sad" as the positive class |
 
 ## Review notes
